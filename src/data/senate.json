@@ -218,7 +218,7 @@
         "incumbent": {
           "name": "Ashley Moody",
           "party": "R",
-          "note": "Appointed after Rubio resigned to serve as Secretary of State",
+          "note": "Appointed after Rubio resigned to serve as Secretary of State.",
           "firstElected": 2025
         },
         "candidates": [
@@ -434,7 +434,8 @@
           "name": "Mitch McConnell",
           "party": "R",
           "retiring": true,
-          "firstElected": 1984
+          "firstElected": 1984,
+          "note": "Former Senate Majority and Minority leader."
         },
         "candidates": [
           {
@@ -479,7 +480,7 @@
           "name": "Bill Cassidy",
           "party": "R",
           "retiring": true,
-          "note": "Lost renomination.",
+          "note": "Lost renomination due to voting to convict Trump after January 6th riot. Placed third in primary.",
           "firstElected": 2014
         },
         "candidates": [
@@ -725,7 +726,6 @@
           "retiring": true
         },
         "candidates": [
-          { "name": "Alani Bankhead", "party": "D", "status": "nominee" },
           {
             "name": "Kurt Alme",
             "party": "R",
@@ -737,7 +737,8 @@
             "party": "I",
             "status": "nominee",
             "note": "Former University of Montana president"
-          }
+          },
+          { "name": "Alani Bankhead", "party": "D", "status": "nominee" }
         ],
         "note": "Daines is the incumbent. Independent Seth Bodnar could complicate the race in a state with a history of electing independents."
       }
@@ -904,7 +905,8 @@
           "name": "Thom Tillis",
           "party": "R",
           "retiring": true,
-          "firstElected": 2014
+          "firstElected": 2014,
+          "note": "Frequent Trump critic decided to retire."
         },
         "candidates": [
           {
@@ -946,7 +948,7 @@
         "incumbent": {
           "name": "Jon Husted",
           "party": "R",
-          "note": "Appointed after JD Vance resigned to serve as Vice President",
+          "note": "Appointed after JD Vance resigned to serve as Vice President.",
           "firstElected": 2025
         },
         "candidates": [
@@ -1071,7 +1073,7 @@
           "name": "Darline Graham",
           "party": "R",
           "firstElected": 2026,
-          "note": "After winning the primary Lindsay Graham unexpectedly passed away. The governor appointed his sister to finish his term."
+          "note": "The governor appointed her after the unexpected death of her brother Lindsay Graham. Ran for the full term.."
         },
         "candidates": [
           {
@@ -1172,7 +1174,7 @@
           "party": "R",
           "firstElected": 2002,
           "retiring": true,
-          "note": "Lost renomination."
+          "note": "Lost renomination after a bitter primary runoff against controversial Texas AG Ken Paxton. Trump endorsed his opponent."
         },
         "candidates": [
           {
