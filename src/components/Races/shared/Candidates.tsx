@@ -10,14 +10,33 @@ import CandidateAvatar from "./CandidateAvatar";
 import { cleanName } from "../../../utils/parseString";
 import { Typography } from "@mui/material";
 
-function groupCandidatesByParty(candidates: Candidate[]): PartyGroup[] {
+function groupCandidatesByParty(
+  candidates: Candidate[],
+  incumbentData: Incumbent | null,
+): PartyGroup[] {
   const partyMap = new Map<string, Candidate[]>();
-  for (const candidate of candidates) {
+  const incumbents =
+    incumbentData &&
+    candidates.filter((candidate) => candidate.name === incumbentData.name);
+  const nonIncumbentCandidates = incumbentData
+    ? candidates.filter((candidate) => candidate.name !== incumbentData.name)
+    : candidates;
+  if (incumbents) {
+    for (const incumbent of incumbents) {
+      if (!partyMap.has(incumbent.party)) {
+        partyMap.set(incumbent.party, []);
+      }
+      partyMap.get(incumbent.party)?.push(incumbent);
+    }
+  }
+  for (const candidate of nonIncumbentCandidates) {
     if (!partyMap.has(candidate.party)) {
       partyMap.set(candidate.party, []);
     }
     partyMap.get(candidate.party)!.push(candidate);
   }
+
+  console.log(partyMap);
   return Array.from(partyMap.entries()).map(([party, candidates]) => ({
     party,
     candidates,
@@ -35,7 +54,7 @@ export function displayCandidateData(
     return <Typography>Please select a state</Typography>;
   }
 
-  const groups = groupCandidatesByParty(candidateData);
+  const groups = groupCandidatesByParty(candidateData, incumbent);
 
   return (
     <>
@@ -50,7 +69,6 @@ export function displayCandidateData(
             const candidateName = candidate.name.includes(" (")
               ? cleanName(candidate.name)
               : candidate.name;
-            // for now do this for some politicians and use the name from the json directly for fetching the img
             return (
               <div
                 style={{
@@ -123,6 +141,17 @@ export function displayIncumbentData(
         <strong>First elected: </strong>
         {incumbentData.firstElected}
       </Typography>
+      {incumbentData.retiring && (
+        <Typography>
+          <strong>Retiring</strong>
+        </Typography>
+      )}
+      {incumbentData.note && (
+        <Typography>
+          <strong>Notes: </strong>
+          {incumbentData.note}
+        </Typography>
+      )}
     </div>
   );
 }

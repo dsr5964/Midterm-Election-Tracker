@@ -661,7 +661,8 @@
               "incumbent": {
                 "name": "James Gallagher (California politician)",
                 "party": "R",
-                "firstElected": 2026
+                "firstElected": 2026,
+                "note": "Elected in special election for this open seat after the death of incumbent Doug LaMalfa."
               },
               "ratings": [
                 "safe-d",
@@ -719,7 +720,8 @@
               "incumbent": {
                 "name": "Ami Bera",
                 "party": "D",
-                "firstElected": 2012
+                "firstElected": 2012,
+                "note": "Ami Bera now running in the erd district after being redistricted from the 6th district."
               },
 
               "ratings": ["safe-d"],
@@ -801,7 +803,7 @@
                 "name": "Kevin Kiley (politician)",
                 "party": "I",
                 "firstElected": 2022,
-                "note": "Kevin Kiley is now running in the 6th district after being redistricted from the 3rd district."
+                "note": "Kevin Kiley is now running in the 6th district after being redistricted from the 3rd district. Initially was elected as a Republican before switching parties"
               },
               "ratings": [
                 "safe-d",
@@ -930,11 +932,11 @@
                 "name": "Nancy Pelosi",
                 "party": "D",
                 "firstElected": 1987,
-                "retiring": true
+                "retiring": true,
+                "note": "Former Speaker of the House and House Minority leader."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
-              "note": "Top-two primary \u2014 two Democrats advanced. Pelosi is current incumbent in redrawn district.",
               "candidates": [
                 {
                   "name": "Scott Wiener",
@@ -1329,7 +1331,6 @@
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
-              "note": "Julia Brownley is current incumbent; Jacqui Irwin is the Democratic nominee in redrawn district.",
               "candidates": [
                 {
                   "name": "Jacqui Irwin",
@@ -1511,11 +1512,11 @@
               "incumbent": {
                 "name": "Jimmy Gomez",
                 "party": "D",
-                "firstElected": 2017
+                "firstElected": 2017,
+                "note": "Jimmy Gomez faces sexual assault allegations while facing a tough reelection from a challenger to his left."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
-              "note": "Top-two primary \u2014 two Democrats advanced.",
               "candidates": [
                 {
                   "name": "Jimmy Gomez",
@@ -1604,11 +1605,11 @@
               "incumbent": {
                 "name": "Linda Sánchez",
                 "party": "D",
-                "firstElected": 2002
+                "firstElected": 2002,
+                "note": "Linda Sánchez is now running in 41st district after redistricting."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
-              "note": "Linda Sánchez is current incumbent running in redrawn CA-41.",
               "candidates": [
                 {
                   "name": "Hilda Solis",
@@ -1651,11 +1652,11 @@
               "incumbent": {
                 "name": "Young Kim",
                 "party": "R",
-                "firstElected": 2020
+                "firstElected": 2020,
+                "note": "Due to redistricting the incumbent is facing Republican Representative Ken Calvert from the 41st district."
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
-              "note": "Young Kim is current incumbent in redrawn district. She faces Representative Ken Calvert who was redistricted from the 41st district.",
               "candidates": [
                 {
                   "name": "Young Kim",
@@ -1675,11 +1676,11 @@
               "incumbent": {
                 "name": "Ken Calvert",
                 "party": "R",
-                "firstElected": 1992
+                "firstElected": 1992,
+                "note": "Ken Calvert is now running in the 40th district against another Republican due to redistricting."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
-              "note": "Ken Calvert is current incumbent; Linda Sánchez running in redrawn district.",
               "candidates": [
                 {
                   "name": "Linda Sánchez",
@@ -2974,7 +2975,7 @@
                 "name": "Sheila Cherfilus-McCormick",
                 "party": "D",
                 "firstElected": 2022,
-                "note": "The incumbent resigned due to a financial corruption scandal but US representative Debbie Wasserman Schultz from the 25th distirct won the primary in the 20th."
+                "note": "The incumbent resigned due to a financial corruption scandal. Representative Debbie Wasserman Schultz from the 25th distirct is the nominee for this district."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -3032,7 +3033,7 @@
                 "name": "Lois Frankel",
                 "party": "D",
                 "firstElected": "2012",
-                "note": "Lois Frankel is running for reelection in the 23rd district."
+                "note": "After redistricting, Lois Frankel is now running for reelection in the 23rd district."
               },
               "ratings": [
                 "tossup",
@@ -3067,7 +3068,7 @@
                 "name": "Jared Moskowitz",
                 "party": "D",
                 "firstElected": 2022,
-                "note": "Moskowitz was running for reelection in the 25th district."
+                "note": "After redistricting, Moskowitz is now running for reelection in the 25th district."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -3115,7 +3116,7 @@
                 "name": "Debbie Wasserman Schultz",
                 "party": "D",
                 "firstElected": 2004,
-                "note": "Debbie Waserman Schultz was redistricted from the 25th district."
+                "note": "After redistricting, Debbie Wasserman Schultz is now running for reelection in the 20th district."
               },
               "ratings": [
                 "lean-d",
@@ -3251,7 +3252,8 @@
                 "name": "Buddy Carter",
                 "party": "R",
                 "firstElected": 2014,
-                "retiring": true
+                "retiring": true,
+                "note": "Retiring to run for US senate. Eliminated after finishing third behind Representative Mike Collins and candidate Derek Dooley."
               },
               "ratings": [
                 "safe-r",
@@ -3273,7 +3275,7 @@
                   "status": "nominee"
                 },
                 {
-                  "name": "Jim Kingston (politician)",
+                  "name": "Jim Kingston",
                   "party": "R",
                   "status": "nominee"
                 }
@@ -3760,7 +3762,7 @@
                 "party": "D",
                 "firstElected": 2013,
                 "retiring": true,
-                "note": "Retiring to run for US Senate."
+                "note": "Retiring to run for US Senate. Finished third in the primary."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -3807,7 +3809,8 @@
                 "name": "Chuy García",
                 "party": "D",
                 "firstElected": 2018,
-                "retiring": true
+                "retiring": true,
+                "note": "Controversy from late retirement announcement in order to get his preferred candidate as his successor."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -3904,11 +3907,10 @@
                 "party": "D",
                 "firstElected": 2016,
                 "retiring": true,
-                "note": "Retiring to run for US Senate."
+                "note": "Retiring to run for US Senate. Placed second in the primary."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
-              "note": "Raja Krishnamoorthi is current incumbent.",
               "candidates": [
                 {
                   "name": "Melissa Bean",
@@ -4495,7 +4497,7 @@
                 "party": "R",
                 "firstElected": 2020,
                 "retiring": true,
-                "note": "Retiring to run for governor."
+                "note": "Retiring to run for governor. Surprise lost in primary to outsider Zach Lahn."
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
@@ -4896,7 +4898,8 @@
               "incumbent": {
                 "name": "Mike Johnson",
                 "party": "R",
-                "firstElected": 2016
+                "firstElected": 2016,
+                "note": "Current Speaker of the House."
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
@@ -5022,7 +5025,8 @@
                 "name": "Jared Golden",
                 "party": "D",
                 "firstElected": 2018,
-                "retiring": true
+                "retiring": true,
+                "note": "Moderate Democrat in a district Trump won. Dropped reelection after facing challenger from his left."
               },
               "ratings": [
                 "lean-r",
@@ -5358,7 +5362,8 @@
               "incumbent": {
                 "name": "Katherine Clark",
                 "party": "D",
-                "firstElected": 2013
+                "firstElected": 2013,
+                "note": "Current House Minority whip."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -5383,7 +5388,7 @@
                 "party": "D",
                 "firstElected": 2014,
                 "retiring": true,
-                "note": "Retiring to run for US Senate."
+                "note": "Retiring to run for US Senate. Placed second in primary against incumbent."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -5781,7 +5786,7 @@
                 "party": "D",
                 "firstElected": 2018,
                 "retiring": true,
-                "note": "Retiring to run for US Senate."
+                "note": "Retiring to run for US Senate. Lost a close bitter primary to Abdul El-Sayed. Later sparked controvery by endorsing the Republican."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -5895,7 +5900,7 @@
                 "party": "D",
                 "firstElected": 2018,
                 "retiring": true,
-                "note": "Retiring to run for US Senate."
+                "note": "Retiring to run for US Senate. Lost primary to progressive Lt. Governor Peggy Flanagan."
               },
               "ratings": [
                 "likely-d",
@@ -6290,7 +6295,8 @@
               "incumbent": {
                 "name": "Emanuel Cleaver",
                 "party": "D",
-                "firstElected": 2004
+                "firstElected": 2004,
+                "note": "Republicans tried to redistrict the map so incumbent would lose. Map was eventually throw out by courts."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -6719,7 +6725,7 @@
                 "party": "D",
                 "firstElected": 2018,
                 "retiring": true,
-                "note": "Running for U.S. Senate in New Hampshire."
+                "note": "Retiring to run for U.S. Senate in New Hampshire."
               },
               "ratings": [
                 "likely-d",
@@ -7059,7 +7065,8 @@
               "incumbent": {
                 "name": "Analilia Mejia",
                 "party": "D",
-                "firstElected": 2026
+                "firstElected": 2026,
+                "note": "Elected in a special election to replace former Representative Mikie Sherrill after she became NJ governor."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -7409,7 +7416,8 @@
               "incumbent": {
                 "name": "Hakeem Jeffries",
                 "party": "D",
-                "firstElected": 2012
+                "firstElected": 2012,
+                "note": "Current House Minority leader."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -7456,7 +7464,7 @@
                 "name": "Dan Goldman",
                 "party": "D",
                 "firstElected": 2022,
-                "note": "Incumbent lost renomination."
+                "note": "Incumbent lost renomination to progressive challenger."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -7527,7 +7535,7 @@
                 "name": "Adriano Espaillat",
                 "party": "D",
                 "firstElected": 2016,
-                "note": "Incumbent lost renomination."
+                "note": "Incumbent lost renomination to progressive challenger."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -7893,7 +7901,8 @@
               "incumbent": {
                 "name": "Don Davis (North Carolina politician)",
                 "party": "D",
-                "firstElected": 2022
+                "firstElected": 2022,
+                "note": "Republicans redistricted NC house map to flip Don Davis' district."
               },
               "ratings": [
                 "tossup",
@@ -8528,7 +8537,7 @@
                 "name": "Max Miller (politician)",
                 "party": "R",
                 "firstElected": 2020,
-                "note": "Max Miller is under scrutiny due to personal scandal, with some Republicans calling on him to resign."
+                "note": "Max Miller is under scrutiny due to personal scandal."
               },
               "ratings": [
                 "tossup",
@@ -8596,7 +8605,8 @@
               "incumbent": {
                 "name": "Marcy Kaptur",
                 "party": "D",
-                "firstElected": 1982
+                "firstElected": 1982,
+                "note": "Republicans redistricted OH house map to flip Marcy Kaptur's district."
               },
               "ratings": [
                 "lean-d",
@@ -9113,7 +9123,8 @@
               "incumbent": {
                 "name": "Brian Fitzpatrick (American politician)",
                 "party": "R",
-                "firstElected": 2016
+                "firstElected": 2016,
+                "note": "Moderate Republican and overperformer. Reelected in a district Kamala Harris won in 2024."
               },
               "ratings": [
                 "tossup",
@@ -9626,7 +9637,7 @@
     "SC": {
       "name": "South Carolina",
       "race": {
-        "mustWatch": false,
+        "mustWatch": true,
         "ratings": "likely-r",
         "primaryDate": "2026-06-09",
         "districts": [
@@ -9637,7 +9648,7 @@
                 "party": "R",
                 "firstElected": 2020,
                 "retiring": true,
-                "note": "Retiring to run for governor."
+                "note": "Retiring to run for governor. Eliminated in the primary before the runoff."
               },
               "ratings": [
                 "tossup",
@@ -9843,11 +9854,10 @@
                 "party": "R",
                 "firstElected": 2018,
                 "retiring": true,
-                "note": "Retiring to run for governor."
+                "note": "Retiring to run for governor. Eliminated in the primary."
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
-              "note": "Dusty Johnson is current incumbent.",
               "candidates": [
                 {
                   "name": "Nicole Gronli",
@@ -9968,7 +9978,7 @@
                 "name": "Andy Ogles",
                 "party": "R",
                 "firstElected": 2022,
-                "note": "Incumbent lost renomination."
+                "note": "Incumbent lost renomination due to personal scandal."
               },
               "ratings": [
                 "safe-r",
@@ -10004,7 +10014,7 @@
                 "party": "R",
                 "firstElected": 2018,
                 "retiring": true,
-                "note": "Retiring to run for governor."
+                "note": "Retiring to run for governor. Eliminated in the primary."
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
@@ -10027,7 +10037,8 @@
               "incumbent": {
                 "name": "Matt Van Epps",
                 "party": "R",
-                "firstElected": 2025
+                "firstElected": 2025,
+                "note": "Elected in a special election in 2025 to replace Representative Mark Green."
               },
               "ratings": [
                 "safe-r",
@@ -10086,7 +10097,7 @@
                 "party": "D",
                 "firstElected": 2006,
                 "retiring": true,
-                "note": "Retiring after redistricting."
+                "note": "Retiring after Republicans' redistricting."
               },
               "ratings": [
                 "likely-r",
@@ -10151,7 +10162,8 @@
               "incumbent": {
                 "name": "Dan Crenshaw",
                 "party": "R",
-                "firstElected": 2018
+                "firstElected": 2018,
+                "note": "Incumbent lost renomination."
               },
               "ratings": [
                 "safe-r",
@@ -10338,7 +10350,7 @@
                 "name": "Al Green (politician)",
                 "party": "D",
                 "firstElected": 2004,
-                "note": "Al Green was redistricted from the 9th district and lost renomination."
+                "note": "Due to redistricting, Al Green ran in the 18th district and lost renomination to Representative Christian Menefee."
               },
               "ratings": [
                 "likely-r",
@@ -10583,7 +10595,7 @@
                 "name": "Christian Menefee",
                 "party": "D",
                 "firstElected": 2025,
-                "note": "Al Green was redistricted from the 9th district and lost renomination."
+                "note": "Elected in a special election after the death of Representative Sylvester Turner."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -10656,7 +10668,7 @@
                 "party": "R",
                 "firstElected": 2018,
                 "retiring": true,
-                "note": "Retiring to run for Texas attorney general."
+                "note": "Retiring to run for Texas attorney general. Lost primary."
               },
               "ratings": [
                 "safe-r",
@@ -10794,8 +10806,7 @@
               "incumbent": {
                 "name": "Roger Williams (Texas politician)",
                 "party": "R",
-                "firstElected": 2012,
-                "note": "Marc Veasey redistricted from the 33rd district."
+                "firstElected": 2012
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
@@ -10875,7 +10886,8 @@
               "incumbent": {
                 "name": "Henry Cuellar",
                 "party": "D",
-                "firstElected": 2004
+                "firstElected": 2004,
+                "note": "Conservative Democrat won in Trump district in 2024."
               },
               "ratings": [
                 "likely-d",
@@ -10933,7 +10945,8 @@
                 "name": "Jasmine Crockett",
                 "party": "D",
                 "firstElected": 2022,
-                "retiring": true
+                "retiring": true,
+                "note": "Retiring to run for Senate. Lost primary to State Representative James Talarico."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -10980,7 +10993,7 @@
                 "name": "Julie Johnson (politician)",
                 "party": "D",
                 "firstElected": 2022,
-                "note": "Redistricted from 32nd distict to 33rd district.. Lost renomination."
+                "note": "Due to redistricting incumbent ran for reelection in the 33rd district. Lost renomination to former congressman Collin Allred.."
               },
               "ratings": [
                 "safe-r",
@@ -11015,8 +11028,7 @@
                 "name": "Marc Veasey",
                 "party": "D",
                 "firstElected": 2012,
-                "retiring": true,
-                "note": "Julie Johnson redistricted from the 32nd district. Incumbent lost renomination."
+                "retiring": true
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -11039,7 +11051,8 @@
               "incumbent": {
                 "name": "Vicente Gonzalez (American politician)",
                 "party": "D",
-                "firstElected": 2016
+                "firstElected": 2016,
+                "note": "Republicans redistricted TX map to flip incumbent's district."
               },
               "ratings": [
                 "lean-d",
@@ -11074,7 +11087,7 @@
                 "name": "Greg Casar",
                 "party": "D",
                 "firstElected": 2022,
-                "note": "Redistricted from the 35th to the 37th district."
+                "note": "Redistricted from the 35th decided to run for reelection in the 37th district."
               },
               "ratings": [
                 "tossup",
@@ -11132,8 +11145,7 @@
                 "name": "Lloyd Doggett",
                 "party": "D",
                 "firstElected": 1994,
-                "retiring": true,
-                "note": "Greg Casar redistricted from the 35th district."
+                "retiring": true
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -11158,7 +11170,7 @@
                 "party": "R",
                 "firstElected": 2022,
                 "retiring": true,
-                "note": "Running for US Senate."
+                "note": "Running for US Senate. Placed a distant third in the primary."
               },
               "ratings": [
                 "safe-r",
@@ -11201,11 +11213,11 @@
               "incumbent": {
                 "name": "Blake Moore",
                 "party": "R",
-                "firstElected": 2020
+                "firstElected": 2020,
+                "note": "Redrawn district now centered around Salt Lake City, creating a heavily Democratic seat. Blake Moore is running for reelection in 2nd district."
               },
               "ratings": ["safe-d"],
               "mustWatch": true,
-              "note": "Redrawn district now centered around Salt Lake City, creating a heavily Democratic-leaning seat despite Blake Moore being the current R incumbent.",
               "candidates": [
                 {
                   "name": "Ben McAdams",
@@ -11225,11 +11237,11 @@
               "incumbent": {
                 "name": "Celeste Maloy",
                 "party": "R",
-                "firstElected": 2023
+                "firstElected": 2023,
+                "note": "Due to redistricting, incumbent is running for reelection in the 3rd district."
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
-              "note": "New district Rep. Blake Moore from UT-1 was redistricted to UT-2.",
               "candidates": [
                 {
                   "name": "Peter Crosby",
@@ -11249,11 +11261,11 @@
               "incumbent": {
                 "name": "Mike Kennedy",
                 "party": "R",
-                "firstElected": 2024
+                "firstElected": 2024,
+                "note": "Due to redistricting, incumbent is running for reelection in 4th district."
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
-              "note": "New district Rep. Celeste Maloy from UT-2 was redistricted to UT-3.",
               "candidates": [
                 {
                   "name": "Kent Udell",
@@ -11278,7 +11290,6 @@
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
-              "note": "New district Congressman Mike Kennedy from UT-3 was redistricted to UT-4.",
               "candidates": [
                 {
                   "name": "Jonny Larsen",
@@ -11612,7 +11623,8 @@
               "incumbent": {
                 "name": "James Walkinshaw",
                 "party": "D",
-                "firstElected": 2024
+                "firstElected": 2024,
+                "note": "Elected in a special election after the death of longtime Congressman Gerry Connolly."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -11689,7 +11701,8 @@
               "incumbent": {
                 "name": "Marie Gluesenkamp Perez",
                 "party": "D",
-                "firstElected": 2022
+                "firstElected": 2022,
+                "note": "Conservative Democrat who won in a Trump district in 2024."
               },
               "ratings": [
                 "lean-d",
@@ -11724,7 +11737,8 @@
                 "name": "Dan Newhouse",
                 "party": "R",
                 "firstElected": 2014,
-                "retiring": true
+                "retiring": true,
+                "note": "A Trump critic that voted to impeach him after the January 6th riot."
               },
               "ratings": [
                 "safe-r",
