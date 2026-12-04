@@ -412,13 +412,12 @@
         },
         "candidates": [
           {
-            "name": "Adam Hamilton (pastor)",
+            "name": "Adam Hamilton",
             "party": "D",
             "status": "nominee"
           },
           { "name": "Roger Marshall", "party": "R", "status": "nominee" }
-        ],
-        "note": "Deep red state. Marshall running for re-election."
+        ]
       }
     },
 
@@ -524,7 +523,8 @@
         "incumbent": {
           "name": "Susan Collins",
           "party": "R",
-          "firstElected": 1996
+          "firstElected": 1996,
+          "note": "Only Republican Senator in a state Kamala Harris won in 2024."
         },
         "candidates": [
           {
