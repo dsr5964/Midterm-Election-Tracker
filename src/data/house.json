@@ -721,7 +721,7 @@
                 "name": "Ami Bera",
                 "party": "D",
                 "firstElected": 2012,
-                "note": "Ami Bera now running in the erd district after being redistricted from the 6th district."
+                "note": "Ami Bera now running in the 3rd district after being redistricted from the 6th district."
               },
 
               "ratings": ["safe-d"],
@@ -803,7 +803,7 @@
                 "name": "Kevin Kiley (politician)",
                 "party": "I",
                 "firstElected": 2022,
-                "note": "Kevin Kiley is now running in the 6th district after being redistricted from the 3rd district. Initially was elected as a Republican before switching parties"
+                "note": "Now running in this district after being redistricted from the 3rd. Elected a Republican but switched to an Independent who caucuses with Republicans."
               },
               "ratings": [
                 "safe-d",
@@ -838,11 +838,11 @@
               "incumbent": {
                 "name": "Doris Matsui",
                 "party": "D",
-                "firstElected": 2005
+                "firstElected": 2005,
+                "note": "Top-two primary. Two Democrats advanced, no Republican. Being challenged from her left."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
-              "note": "Top-two primary \u2014 two Democrats advanced, no Republican.",
               "candidates": [
                 {
                   "name": "Doris Matsui",
@@ -1015,7 +1015,7 @@
                 "name": "Aisha Wahab",
                 "party": "D",
                 "firstElected": 2026,
-                "note": "Aisha Wahab was elected in a special election to replace disgraced congressman Eric Swalwell who resigned after sexual assault allegations."
+                "note": "Elected in a special election to replace disgraced congressman Eric Swalwell who resigned after sexual assault allegations."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -2362,7 +2362,8 @@
               "incumbent": {
                 "name": "Sarah McBride",
                 "party": "D",
-                "firstElected": 2024
+                "firstElected": 2024,
+                "note": "The first transgender member of Congress."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
@@ -2567,7 +2568,7 @@
                 "name": "Cory Mills",
                 "party": "R",
                 "firstElected": 2022,
-                "note": "Incumbent lost renomination. This is due to personal sexual assault scandal."
+                "note": "Incumbent lost renomination, due to personal sexual assault scandal."
               },
               "ratings": [
                 "lean-r",
@@ -3591,7 +3592,8 @@
               "incumbent": {
                 "name": "Clay Fuller",
                 "party": "R",
-                "firstElected": 2026
+                "firstElected": 2026,
+                "note": "Elected in a special election to replace Rep. Marjorie Taylor Greene, who resigned the seat."
               },
               "ratings": ["safe-r"],
               "mustWatch": false,
@@ -7066,7 +7068,7 @@
                 "name": "Analilia Mejia",
                 "party": "D",
                 "firstElected": 2026,
-                "note": "Elected in a special election to replace former Representative Mikie Sherrill after she became NJ governor."
+                "note": "Elected in a special election to replace Rep. Mikie Sherrill after she became NJ governor."
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
