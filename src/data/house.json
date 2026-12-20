@@ -401,13 +401,13 @@
               "mustWatch": true,
               "candidates": [
                 {
-                  "name": "Jay Feely",
-                  "party": "R",
+                  "name": "Amish Shah",
+                  "party": "D",
                   "status": "nominee"
                 },
                 {
-                  "name": "Amish Shah",
-                  "party": "D",
+                  "name": "Jay Feely",
+                  "party": "R",
                   "status": "nominee"
                 }
               ]
@@ -593,7 +593,7 @@
           {
             "AZ-8": {
               "incumbent": {
-                "name": "Abraham Hamadeh",
+                "name": "Abe Hamadeh",
                 "party": "R",
                 "firstElected": 2024
               },
@@ -617,7 +617,7 @@
                   "status": "nominee"
                 },
                 {
-                  "name": "Abraham Hamadeh",
+                  "name": "Abe Hamadeh",
                   "party": "R",
                   "status": "nominee"
                 }
@@ -4820,11 +4820,6 @@
                   "name": "Steve Scalise",
                   "party": "R",
                   "status": "nominee"
-                },
-                {
-                  "name": "Randall Arrington",
-                  "party": "R",
-                  "status": "nominee"
                 }
               ]
             }
@@ -4847,11 +4842,6 @@
                 {
                   "name": "Peter Williams",
                   "party": "R",
-                  "status": "nominee"
-                },
-                {
-                  "name": "Renada Collins",
-                  "party": "D",
                   "status": "nominee"
                 },
                 {
@@ -4878,17 +4868,22 @@
                   "status": "nominee"
                 },
                 {
-                  "name": "Tia LeBrun",
-                  "party": "D",
-                  "status": "nominee"
-                },
-                {
                   "name": "Caleb Walker (candidate)",
                   "party": "D",
                   "status": "nominee"
                 },
                 {
+                  "name": "Priscilla Gonzalez",
+                  "party": "D",
+                  "status": "nominee"
+                },
+                {
                   "name": "Clay Higgins",
+                  "party": "R",
+                  "status": "nominee"
+                },
+                {
+                  "name": "Kate Cotten",
                   "party": "R",
                   "status": "nominee"
                 }
@@ -4918,11 +4913,6 @@
                 },
                 {
                   "name": "Mike Johnson",
-                  "party": "R",
-                  "status": "nominee"
-                },
-                {
-                  "name": "Mike Nichols (biologist)",
                   "party": "R",
                   "status": "nominee"
                 }

@@ -64,28 +64,30 @@ export default function HouseDistricts({
   };
 
   return (
-    <>
+    <div
+      style={{
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+      }}
+    >
       <Box
         sx={{
-          display: "flex",
-          justifyContent: "space-evenly",
           p: 1,
-          width: "100%",
+          minWidth: "75%",
+          maxWidth: "100%",
+          display: "flex",
+          m: 0,
+          gap: 2,
         }}
       >
         {numDemocratMembers !== null && (
-          <Typography
-            sx={{ fontWeight: "bold", paddingRight: "10px" }}
-            className="Democrat-text"
-          >
+          <Typography sx={{ fontWeight: "bold" }} className="Democrat-text">
             {numDemocratMembers}
           </Typography>
         )}
         {numRepublicanMembers !== null && (
-          <Typography
-            sx={{ fontWeight: "bold", paddingRight: "10px" }}
-            className="Republican-text"
-          >
+          <Typography sx={{ fontWeight: "bold" }} className="Republican-text">
             {numRepublicanMembers}
           </Typography>
         )}{" "}
@@ -138,7 +140,6 @@ export default function HouseDistricts({
               onChange={() => handleAccordionClicked(index)}
               expanded={expandedAccordions.includes(index)}
               sx={{
-                width: "100%",
                 backgroundColor: "#262833",
                 color: "white",
                 border: "1px solid #2e303a",
@@ -169,8 +170,18 @@ export default function HouseDistricts({
                     {districtData.mustWatch ? " ⭐️" : ""}
                   </Typography>
                   {!toggleIncumbents && (
-                    <Stack>
-                      <Typography>{districtData.rating}</Typography>
+                    <Stack
+                      style={{
+                        display: "flex",
+                        justifyContent: "center",
+                        alignItems: "center",
+                        maxWidth: "52px",
+                        marginRight: 10,
+                      }}
+                    >
+                      <Typography style={{ textAlign: "center" }}>
+                        {districtData.rating}
+                      </Typography>
                       <div
                         className={stripeClass}
                         style={{
@@ -179,6 +190,7 @@ export default function HouseDistricts({
                           borderRadius: "4px",
                           backgroundColor: ratingColor,
                           flexShrink: 0,
+                          marginRight: 10,
                         }}
                       />
                     </Stack>
@@ -203,6 +215,6 @@ export default function HouseDistricts({
           );
         })}
       </Box>
-    </>
+    </div>
   );
 }
