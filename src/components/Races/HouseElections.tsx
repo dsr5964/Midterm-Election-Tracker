@@ -74,9 +74,9 @@ export default function HouseDistricts({
       <Box
         sx={{
           p: 1,
-          minWidth: "75%",
-          maxWidth: "100%",
+          width: "75%",
           display: "flex",
+          justifyContent: "center",
           m: 0,
           gap: 2,
         }}
