@@ -145,6 +145,7 @@ export default function HouseDistricts({
                 border: "1px solid #2e303a",
                 "&:not(:last-child)": { borderBottom: 0 },
                 "&::before": { display: "none" },
+                marginRight: 4,
               }}
             >
               <AccordionSummary
