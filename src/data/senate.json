@@ -68,6 +68,7 @@
           "tossup",
           "tossup",
           "tossup",
+          "tossup",
           "lean-d",
           "tossup",
           "lean-d"
@@ -113,18 +114,7 @@
       "name": "Arkansas",
       "race": {
         "mustWatch": false,
-        "ratings": [
-          "safe-r",
-          "safe-r",
-          "likely-r",
-          "safe-r",
-          "safe-r",
-          "safe-r",
-          "safe-r",
-          "safe-r",
-          "safe-r",
-          "safe-r"
-        ],
+        "ratings": ["safe-r"],
         "seat": "Class 2",
         "isSpecial": false,
         "primaryDate": "2026-03-03",
@@ -344,9 +334,6 @@
         "ratings": [
           "tossup",
           "tossup",
-
-          "tossup",
-          "tossup",
           "lean-r",
           "tossup",
           "tossup",
@@ -425,7 +412,20 @@
       "name": "Kentucky",
       "race": {
         "mustWatch": false,
-        "ratings": ["safe-r"],
+        "ratings": [
+          "safe-r",
+          "likely-r",
+          "safe-r",
+          "safe-r",
+          "safe-r",
+          "safe-r",
+          "safe-r",
+          "safe-r",
+          "safe-r",
+          "safe-r",
+          "safe-r",
+          "safe-r"
+        ],
         "seat": "Class 2",
         "isSpecial": false,
         "primaryDate": "2026-05-19",
@@ -455,7 +455,7 @@
     "LA": {
       "name": "Louisiana",
       "race": {
-        "mustWatch": false,
+        "mustWatch": true,
         "ratings": [
           "safe-r",
           "likely-r",
@@ -938,6 +938,7 @@
           "tilt-d",
           "tossup",
           "tossup",
+          "tossup",
           "lean-d",
           "lean-d",
           "lean-d"
@@ -1158,6 +1159,7 @@
           "lean-d",
           "tossup",
           "tilt-d",
+          "tossup",
           "tossup",
           "tossup",
           "lean-d",

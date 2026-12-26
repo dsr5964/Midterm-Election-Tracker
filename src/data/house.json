@@ -1019,7 +1019,6 @@
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
-              "note": "Vacant seat.",
               "candidates": [
                 {
                   "name": "Aisha Wahab",
@@ -1294,18 +1293,7 @@
                 "party": "D",
                 "firstElected": 2012
               },
-              "ratings": [
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "likely-d",
-                "safe-d",
-                "safe-d",
-                "likely-d",
-                "safe-d",
-                "safe-d",
-                "safe-d"
-              ],
+              "ratings": ["safe-d"],
               "mustWatch": false,
               "candidates": [
                 {
@@ -2321,18 +2309,7 @@
                 "party": "D",
                 "firstElected": 2018
               },
-              "ratings": [
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "likely-d",
-                "safe-d",
-                "safe-d",
-                "safe-d"
-              ],
+              "ratings": ["safe-d"],
               "mustWatch": false,
               "candidates": [
                 {
@@ -2455,7 +2432,18 @@
                 "party": "R",
                 "firstElected": 2020
               },
-              "ratings": ["safe-r"],
+              "ratings": [
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "likely-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r"
+              ],
               "mustWatch": false,
               "candidates": [
                 {
@@ -2516,9 +2504,9 @@
                 "safe-r",
                 "safe-r",
                 "safe-r",
-                "safe-r",
                 "likely-r",
                 "safe-r",
+                "likely-r",
                 "safe-r",
                 "safe-r",
                 "safe-r",
@@ -2732,9 +2720,9 @@
                 "likely-r",
                 "safe-r",
                 "safe-r",
-                "safe-r",
                 "likely-r",
                 "safe-r",
+                "likely-r",
                 "likely-r"
               ],
               "mustWatch": false,
@@ -2801,9 +2789,9 @@
                 "lean-d",
                 "lean-d",
                 "lean-d",
-                "tossup",
+                "lean-d",
                 "likely-d",
-                "lean-d"
+                "tossup"
               ],
               "mustWatch": true,
               "candidates": [
@@ -2836,7 +2824,7 @@
                 "likely-r",
                 "safe-r",
                 "safe-r",
-                "likely-r",
+                "safe-r",
                 "safe-r"
               ],
               "mustWatch": false,
@@ -2895,7 +2883,18 @@
                 "party": "R",
                 "firstElected": 2018
               },
-              "ratings": ["safe-r"],
+              "ratings": [
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "likely-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r"
+              ],
               "mustWatch": false,
               "candidates": [
                 {
@@ -2925,7 +2924,7 @@
                 "safe-r",
                 "safe-r",
                 "likely-r",
-                "likely-r",
+                "safe-r",
                 "safe-r",
                 "safe-r",
                 "safe-r"
@@ -3005,7 +3004,7 @@
                 "safe-r",
                 "safe-r",
                 "safe-r",
-                "likely-r",
+                "safe-r",
                 "safe-r",
                 "likely-r",
                 "safe-r",
@@ -3487,7 +3486,18 @@
                 "retiring": true,
                 "note": "Retiring to run for US Senate."
               },
-              "ratings": ["safe-r"],
+              "ratings": [
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "likely-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r"
+              ],
               "mustWatch": false,
               "note": "Mike Collins is current incumbent; Houston Gaines is the Republican nominee in redrawn district.",
               "candidates": [
@@ -4561,9 +4571,9 @@
                 "likely-r",
                 "likely-r",
                 "likely-r",
+                "likely-r",
+                "likely-r",
                 "safe-r",
-                "likely-r",
-                "likely-r",
                 "safe-r",
                 "likely-r",
                 "safe-r"
@@ -4952,7 +4962,7 @@
                 "firstElected": 2024,
                 "note": "Cleo Fields dropped his reelection campaign due to redistricting"
               },
-              "ratings": ["safe-r", "safe-r", "safe-r", "safe-r", "likely-r"],
+              "ratings": ["safe-r"],
               "mustWatch": true,
               "candidates": [
                 {
@@ -4984,18 +4994,7 @@
                 "party": "D",
                 "firstElected": 2008
               },
-              "ratings": [
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "likely-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d"
-              ],
+              "ratings": ["safe-d"],
               "mustWatch": false,
               "candidates": [
                 {
@@ -5482,7 +5481,6 @@
               "ratings": [
                 "safe-r",
                 "safe-r",
-                "safe-r",
                 "likely-r",
                 "likely-r",
                 "safe-r",
@@ -5747,8 +5745,8 @@
               "ratings": [
                 "tossup",
                 "tilt-r",
-                "tossup",
                 "lean-d",
+                "tossup",
                 "lean-d",
                 "lean-d",
                 "lean-d",
@@ -6578,7 +6576,7 @@
                 "likely-d",
                 "safe-d",
                 "likely-d",
-                "safe-d",
+                "likely-d",
                 "likely-d"
               ],
               "mustWatch": false,
@@ -7311,12 +7309,12 @@
                 "tilt-d",
                 "likely-d",
                 "safe-d",
-                "likely-d",
-                "likely-d",
                 "safe-d",
                 "likely-d",
                 "safe-d",
-                "likely-d"
+                "likely-d",
+                "safe-d",
+                "safe-d"
               ],
               "mustWatch": false,
               "candidates": [
@@ -7793,7 +7791,18 @@
                 "party": "R",
                 "firstElected": 2022
               },
-              "ratings": ["safe-r"],
+              "ratings": [
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "likely-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r"
+              ],
               "mustWatch": false,
               "candidates": [
                 {
@@ -8049,9 +8058,9 @@
                 "safe-r",
                 "safe-r",
                 "safe-r",
+                "likely-r",
+                "likely-r",
                 "safe-r",
-                "likely-r",
-                "likely-r",
                 "safe-r",
                 "safe-r",
                 "safe-r"
@@ -8541,7 +8550,7 @@
                 "tossup",
                 "tossup",
                 "likely-d",
-                "lean-d"
+                "tossup"
               ],
               "mustWatch": true,
               "candidates": [
@@ -9052,18 +9061,7 @@
                 "party": "D",
                 "firstElected": 2024
               },
-              "ratings": [
-                "safe-d",
-                "safe-d",
-                "likely-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d"
-              ],
+              "ratings": ["safe-d"],
               "mustWatch": false,
               "candidates": [
                 {
@@ -9178,7 +9176,6 @@
               },
               "ratings": ["safe-d"],
               "mustWatch": false,
-              "note": "Dwight Evans is current incumbent. Republican ran unopposed in primary.",
               "candidates": [
                 {
                   "name": "Chris Rabb",
@@ -9520,7 +9517,18 @@
                 "party": "R",
                 "firstElected": 2010
               },
-              "ratings": ["safe-r"],
+              "ratings": [
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "likely-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r"
+              ],
               "mustWatch": false,
               "candidates": [
                 {
@@ -9543,17 +9551,7 @@
                 "party": "D",
                 "firstElected": 2022
               },
-              "ratings": [
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "likely-d",
-                "safe-d",
-                "safe-d",
-                "safe-d"
-              ],
+              "ratings": ["safe-d"],
               "mustWatch": false,
               "candidates": [
                 {
@@ -10036,9 +10034,9 @@
                 "safe-r",
                 "safe-r",
                 "safe-r",
+                "safe-r",
+                "safe-r",
                 "likely-r",
-                "safe-r",
-                "safe-r",
                 "safe-r",
                 "safe-r",
                 "safe-r",
@@ -10385,8 +10383,8 @@
                 "safe-r",
                 "safe-r",
                 "likely-r",
-                "likely-r",
                 "safe-r",
+                "likely-r",
                 "safe-r",
                 "safe-r",
                 "safe-r",
@@ -10565,7 +10563,18 @@
                 "party": "R",
                 "firstElected": 1996
               },
-              "ratings": ["safe-r"],
+              "ratings": [
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "likely-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r"
+              ],
               "mustWatch": false,
               "candidates": [
                 {
@@ -10963,7 +10972,18 @@
                 "party": "R",
                 "firstElected": 2002
               },
-              "ratings": ["safe-r"],
+              "ratings": [
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "likely-r",
+                "safe-r",
+                "safe-r",
+                "safe-r",
+                "safe-r"
+              ],
               "mustWatch": false,
               "candidates": [
                 {
@@ -11846,18 +11866,7 @@
                 "party": "D",
                 "firstElected": 2018
               },
-              "ratings": [
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "safe-d",
-                "likely-d",
-                "safe-d",
-                "safe-d",
-                "safe-d"
-              ],
+              "ratings": ["safe-d"],
               "mustWatch": false,
               "candidates": [
                 {
